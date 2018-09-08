@@ -135,3 +135,9 @@ password secret
 
 topic # out 2
 ```
+
+Restart the Mosquitto service.
+
+```bash
+sudo service mosquitto stop && sudo service mosquitto start
+```
