@@ -1,7 +1,7 @@
 1. Install the required Raspbian packages
 
 ```bash
-sudo apt-get install python-rpi.gpio python-rpi.gpio-dbgsym raspi-gpio
+sudo apt-get install python3 python-rpi.gpio python3-rpi.gpio python-rpi.gpio-dbgsym raspi-gpio
 ```
 
 2. Enable SSH using _raspi-config_.
